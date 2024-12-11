@@ -1,4 +1,4 @@
-# Memory Management in Object-Oriented Programming (OOP)
+# Memory Management (Garbage Collection and Pointers in Object-Oriented Programming (OOP)
 
 ## What is Memory Management?
 
